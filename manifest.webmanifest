@@ -1,0 +1,11 @@
+{
+  "name": "MY ENGLISH AI",
+  "short_name": "MY ENGLISH",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5fa",
+  "theme_color": "#111827",
+  "description": "Автономний тренер англійської без API",
+  "icons": []
+}
