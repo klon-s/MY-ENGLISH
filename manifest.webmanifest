@@ -1,0 +1,10 @@
+{
+  "name": "MY ENGLISH AI",
+  "short_name": "MY ENGLISH",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#17171d",
+  "theme_color": "#17171d",
+  "description": "60-денний офлайн-курс англійської мови"
+}
