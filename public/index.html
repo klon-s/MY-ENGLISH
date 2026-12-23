@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17171d"><meta name="description" content="Персональний AI-викладач англійської мови">
+  <link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/css/style.css">
+  <title>MY ENGLISH AI</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark">M</span><span><b>MY ENGLISH</b><small>AI LEARNING</small></span></a>
+      <nav id="navigation" aria-label="Головна навігація">
+        <button class="nav-item active" data-view="home">⌂ <span>Головна</span></button>
+        <button class="nav-item" data-view="vocabulary">▤ <span>Словник</span></button>
+        <button class="nav-item" data-view="speaking">◉ <span>Розмовна практика</span></button>
+        <button class="nav-item" data-view="grammar">✎ <span>Граматика</span></button>
+        <button class="nav-item" data-view="progress">▥ <span>Мій прогрес</span></button>
+        <button class="nav-item" data-view="settings">⚙ <span>Налаштування</span></button>
+      </nav>
+      <div class="sidebar-note"><span class="status-dot"></span> Локальне збереження активне</div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><span class="eyebrow">ТВІЙ ПЕРСОНАЛЬНИЙ ВИКЛАДАЧ</span><h1 id="page-title">Головна</h1></div><button id="theme-toggle" class="icon-button" aria-label="Перемкнути тему">☼</button></header>
+      <section id="view-home" class="view active">
+        <div class="welcome-card"><div><span class="eyebrow">ТВІЙ ШЛЯХ ДО ВІЛЬНОЇ АНГЛІЙСЬКОЇ</span><h2>Маленькі кроки.<br><em>Великі результати.</em></h2><p>15 хвилин практики щодня — і ти впевненіше говоритимеш англійською.</p><button class="primary-button" id="start-lesson">Почати сьогоднішній урок <span>→</span></button></div><div class="welcome-art" aria-hidden="true">A<span>+</span></div></div>
+        <div class="stats-grid"><article class="stat-card"><span>ДЕНЬ НАВЧАННЯ</span><strong id="stat-day">1 / 60</strong><small>Твій навчальний шлях</small></article><article class="stat-card"><span>ВИВЧЕНО СЛІВ</span><strong id="stat-words">0</strong><small>У твоєму словнику</small></article><article class="stat-card"><span>СЕРІЯ ДНІВ</span><strong id="stat-streak">0 🔥</strong><small>Регулярність — ключ</small></article></div>
+        <div class="section-heading"><div><span class="eyebrow">ПЛАН НА СЬОГОДНІ</span><h2>Твій урок</h2></div><span class="pill" id="lesson-status">Ще не розпочато</span></div>
+        <article class="lesson-card"><div class="lesson-icon">✦</div><div class="lesson-info"><h3 id="today-topic">Знайомство — Introducing Yourself</h3><p>10 нових слів · розмовна вправа · коротке повторення</p></div><button class="secondary-button" id="open-vocabulary">Відкрити →</button></article>
+        <div class="section-heading"><div><span class="eyebrow">ПЕРСОНАЛЬНИЙ ПОМІЧНИК</span><h2>Твій локальний тренер</h2></div></div><article class="tutor-card"><div class="tutor-avatar">EN</div><div><h3>Готовий попрактикуватися?</h3><p>Потренуємо короткі діалоги за готовими сценаріями. Працює без API.</p></div><button class="primary-button" data-go="speaking">Почати діалог</button></article>
+      </section>
+      <section id="view-vocabulary" class="view"><div class="section-heading"><div><span class="eyebrow">10 НОВИХ СЛІВ ЩОДНЯ</span><h2>Твій словник</h2></div><button class="primary-button" id="generate-lesson">Відкрити наступний урок</button></div><div id="lesson-content" class="empty-state"><div class="empty-icon">▤</div><h3>Тут з'являться твої слова</h3><p>Уроки та словник уже вбудовані. Нові слова зберігаються локально.</p></div></section>
+      <section id="view-speaking" class="view"><div class="section-heading"><div><span class="eyebrow">ПРАКТИКА БЕЗ СТРАХУ ПОМИЛОК</span><h2>Розмовна практика</h2></div><span class="pill">Beginner</span></div><div class="chat-panel"><div id="chat-messages" class="chat-messages"><div class="message assistant">Hello! 👋 I am your English tutor. What's your name?<small>Привіт! Я твій викладач англійської. Як тебе звати?</small></div></div><form id="chat-form" class="chat-form"><input id="chat-input" maxlength="2000" placeholder="Напиши відповідь англійською..." autocomplete="off" required><button class="primary-button" type="submit">Надіслати →</button></form><p class="helper-text">Працює без API. Озвучення використовує синтез мовлення браузера, якщо він доступний.</p><button id="speak-last" class="secondary-button" type="button">🔊 Прослухати останню фразу</button></div></section>
+      <section id="view-grammar" class="view"><span class="eyebrow">ГРАМАТИКА ЧЕРЕЗ ДІАЛОГИ</span><h2>Навчаємося без зубріння</h2><article class="lesson-card"><div class="lesson-icon">A</div><div class="lesson-info"><h3>Present Simple</h3><p>I work. — Я працюю. · I like English. — Мені подобається англійська.</p></div></article><div class="notice">Граматика подається короткими прикладами та вправами. Перевірка виконується локально.</div></section>
+      <section id="view-progress" class="view"><span class="eyebrow">ТВОЇ РЕЗУЛЬТАТИ</span><h2>Мій прогрес</h2><div class="stats-grid"><article class="stat-card"><span>УСІ СЛОВА</span><strong id="progress-total">0</strong></article><article class="stat-card"><span>ЗНАЮ</span><strong id="progress-known">0</strong></article><article class="stat-card"><span>НА ПОВТОРЕННЯ</span><strong id="progress-review">0</strong></article></div><div class="notice">Статистика формується з даних IndexedDB на цьому пристрої.</div></section>
+      <section id="view-settings" class="view"><span class="eyebrow">ПЕРСОНАЛІЗАЦІЯ</span><h2>Налаштування</h2><article class="settings-card"><label for="level-select">Рівень англійської</label><select id="level-select"><option value="beginner">Початковий (Beginner)</option><option value="elementary">Нижче середнього (Elementary)</option><option value="pre-intermediate">Середній початковий (Pre-Intermediate)</option></select><label for="track-select">Навчальний напрям</label><select id="track-select"><option value="general">Повсякденна англійська</option><option value="it">IT English</option><option value="mixed">Змішаний курс</option></select><label for="minutes-select">Час щодня</label><select id="minutes-select"><option value="15">15 хвилин</option><option value="20">20 хвилин</option><option value="30">30 хвилин</option></select><button id="save-settings" class="primary-button">Зберегти налаштування</button></article><div class="notice">Тема перемикається кнопкою у верхній частині сторінки. Дані навчання не очищуються під час зміни теми.</div></section>
+      <footer>MY ENGLISH AI <span>Навчайся у власному темпі.</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/course-data.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body></html>
