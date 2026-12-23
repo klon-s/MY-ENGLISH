@@ -1,0 +1,12 @@
+{
+  "name": "my-english-ai",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "check": "node --check server/server.js && node --check public/js/app.js && node --check public/js/services/database.js && node --check public/js/services/scheduler.js && node --check public/course-data.js"
+  },
+  "engines": { "node": ">=20" }
+}
